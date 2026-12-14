@@ -1,5 +1,5 @@
 
-name: Build Moadali DZ APK
+name: Build Moadali DZM APK
 
 on:
   workflow_dispatch:
